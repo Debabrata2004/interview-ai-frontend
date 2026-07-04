@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "https://your-backend-name.onrender.com",
+    baseURL: "https://interview-ai-backend-1-mc4d.onrender.com/",
     withCredentials: true,
 })
 
